@@ -1,0 +1,75 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage{csquotes}
+
+% --- Sprache & Encoding ---
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+% --- Layout ---
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{microtype}
+
+% --- Spacing ---
+\usepackage{setspace}
+\setstretch{1.15} % oder \singlespacing für max. Kompression
+
+% --- Header/Footer ---
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[L]{%
+\small
+\parbox{\textwidth}{%
+\makebox[\textwidth][s]{%
+Modelling of Flow in Rivers and Estuaries -- Exercise No.\,2 -- Group 12 -- 30.05.2026%
+}\\
+Laura Böttcher (699133), Bente Baeter (527646), Salah Aldin Tadmory (652298)
+}%
+}
+
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{40pt}
+\renewcommand{\headrulewidth}{0pt}
+
+% --- Math ---
+\usepackage{amsmath}
+
+% --- Figures ---
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\captionsetup{font=small}
+\usepackage{placeins}
+
+% --- Tables ---
+\usepackage{booktabs}
+\usepackage{array}
+\setlength{\tabcolsep}{6pt}
+
+% --- Colors + Links ---
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=black
+}
+
+% --- Bibliography ---
+\usepackage[style=apa]{biblatex}
+\addbibresource{references.bib}
+
+% --- No indent ---
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\input{chapter1}
+\input{chapter2}
+\input{chapter3}
+
+\end{document}
