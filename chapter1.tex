@@ -1,4 +1,39 @@
 \section*{Exercise 2.1}
 \pagestyle{fancy}
 
-text
+The calibration was started with the MQ event because mean discharge conditions provide more stable hydraulic conditions with lower flow velocities and reduced floodplain interaction, allowing a more reliable calibration of the river channel before applying the model to the more complex HQ conditions \parencite{chow}. After obtaining a deviation between measured and calculated water levels of less than $\pm 0.01\,\mathrm{m}$ for the MQ event, the HQ event was calibrated using the MQ results as a basis.
+
+Initially, simulations were performed using the default parameterization of the model. The calculated water levels at Gauges B and C were then compared with the corresponding measured values provided in Tables A and B. Using the default parameters, the simulation resulted in higher water levels at Gauges B and C than the measured values, as shown in Table \ref{tab:calibration_runs}.
+
+\begin{table}[h!]
+\centering
+\caption{Comparison of measured and simulated water levels for different calibration runs}
+\label{tab:calibration_runs}
+\begin{tabular}{lcccc}
+Gauge & A & B & C & D \\
+
+km & (0.00) & (3.31) & (9.69) & (13.81) \\
+
+Measured & 2.00 & 4.50 & 8.08 & -- \\
+\hline
+Calculation 1 & 2.00000 & 4.56469 & 8.09363 & 12.6533 \\
+Calculation 2 & 2.00000 & -- & -- & -- \\
+Calculation 3 & 2.00000 & -- & -- & -- \\
+Calculation 4 & 2.00000 & -- & -- & -- \\
+Calculation 5 & 2.00000 & -- & -- & -- \\
+\end{tabular}
+\end{table}
+
+The calibration was performed by adjusting equivalent sand roughness values (ks-values) within predefined river sections (Table \ref{tab:river_sections_ks}). It was conducted from downstream to upstream to account for backwater effects and ensure stable parameter adjustment. For MQ conditions, ks-values were modified in the river tube, where the main flow is concentrated.
+
+\begin{table}[h!]
+\centering
+\caption{Defined river sections and assigned roughness values}
+\label{tab:river_sections_ks}
+\begin{tabular}{lccc}
+ & Section 1 & Section 2 & Section 3 \\
+\hline
+km & -- & -- & -- \\
+ks-value & -- & -- & -- \\
+\end{tabular}
+\end{table}

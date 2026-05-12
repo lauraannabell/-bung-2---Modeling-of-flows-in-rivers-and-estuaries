@@ -16,5 +16,78 @@
   {}
 \endgroup
 
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{chow}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=229b6674adb0ba55c59cad038e5b35d9}{%
+           family={Chow},
+           familyi={C\bibinitperiod},
+           given={Ven\bibnamedelima Te},
+           giveni={V\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill}%
+      }
+      \strng{namehash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{fullhash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{fullhashraw}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{bibnamehash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{authorbibnamehash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{authornamehash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{authorfullhash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{authorfullhashraw}{229b6674adb0ba55c59cad038e5b35d9}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Open-Channel Hydraulics}
+      \field{year}{1959}
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{chow}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=229b6674adb0ba55c59cad038e5b35d9}{%
+           family={Chow},
+           familyi={C\bibinitperiod},
+           given={Ven\bibnamedelima Te},
+           giveni={V\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill}%
+      }
+      \strng{namehash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{fullhash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{fullhashraw}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{bibnamehash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{authorbibnamehash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{authornamehash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{authorfullhash}{229b6674adb0ba55c59cad038e5b35d9}
+      \strng{authorfullhashraw}{229b6674adb0ba55c59cad038e5b35d9}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Open-Channel Hydraulics}
+      \field{year}{1959}
+    \endentry
+  \enddatalist
+\endrefsection
 \endinput
 
