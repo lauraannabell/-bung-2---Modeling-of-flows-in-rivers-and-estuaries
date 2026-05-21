@@ -1,39 +1,58 @@
-\section*{Exercise 2.1}
-\pagestyle{fancy}
-
-The calibration was started with the MQ event because mean discharge conditions provide more stable hydraulic conditions with lower flow velocities and reduced floodplain interaction, allowing a more reliable calibration of the river channel before applying the model to the more complex HQ conditions \parencite{chow}. After obtaining a deviation between measured and calculated water levels of less than $\pm 0.01\,\mathrm{m}$ for the MQ event, the HQ event was calibrated using the MQ results as a basis.
-
-Initially, simulations were performed using the default parameterization of the model. The calculated water levels at Gauges B and C were then compared with the corresponding measured values provided in Tables A and B. Using the default parameters, the simulation resulted in higher water levels at Gauges B and C than the measured values, as shown in Table \ref{tab:calibration_runs}.
+Initially, simulations were performed using the default parameterization of the model. The calculated water levels at Gauges B and C were then compared with the corresponding measured values provided in Tables A and B. Using the default parameters ($k_{s1(\mathrm{MQ})}$ and $k_{s2(\mathrm{MQ})} = 0.15\,\mathrm{m}$), the simulation resulted in higher water levels at Gauges B and C than the measured values, as shown for Calculation Runs 1--5 in Table \ref{tab:calibration_runs}.
 
 \begin{table}[h!]
 \centering
-\caption{Comparison of measured and simulated water levels for different calibration runs}
+\caption{Comparison of measured and simulated water levels [m] for different calibration runs.}
 \label{tab:calibration_runs}
 \begin{tabular}{lcccc}
 Gauge & A & B & C & D \\
-
 km & (0.00) & (3.31) & (9.69) & (13.81) \\
-
-Measured & 2.00 & 4.50 & 8.08 & -- \\
 \hline
-Calculation 1 & 2.00000 & 4.56469 & 8.09363 & 12.6533 \\
-Calculation 2 & 2.00000 & -- & -- & -- \\
-Calculation 3 & 2.00000 & -- & -- & -- \\
-Calculation 4 & 2.00000 & -- & -- & -- \\
-Calculation 5 & 2.00000 & -- & -- & -- \\
+
+\multicolumn{5}{c}{\textbf{MQ Event}} \\
+\hline
+
+Measured (MQ) & 2.00 & 4.50 & 8.08 & -- \\
+\hline
+Calculation 1: default 
+& 2.00000 & 4.56469 & 8.09363 & 12.6533 \\
+
+Calculation 2: $k_{s1(\mathrm{MQ})}=0.06$ 
+& 2.00000 & 4.50126 & 8.09363 & 12.6533 \\
+
+Calculation 3: $k_{s2(\mathrm{MQ})}=0.06$ 
+& 2.00000 & 4.50126 & 8.03727 & 12.6533 \\
+
+Calculation 4: $k_{s2(\mathrm{MQ})}=0.20$ 
+& 2.00000 & 4.50126 & 8.11690 & 12.6533 \\
+
+Calculation 5: $k_{s2(\mathrm{MQ})}=0.12$ 
+& 2.00000 & 4.50126 & 8.07744 & 12.6533 \\
+
+\hline
+\multicolumn{5}{c}{\textbf{HQ Event}} \\
+\hline
+
+Measured (HQ) & 2.00 & 5.46 & 9.21 & -- \\
+\hline
+Calculation 6: default 
+& 2.00000 & 5.46908 & 9.21185 & 13.6252 \\
+
 \end{tabular}
 \end{table}
 
-The calibration was performed by adjusting equivalent sand roughness values (ks-values) within predefined river sections (Table \ref{tab:river_sections_ks}). It was conducted from downstream to upstream to account for backwater effects and ensure stable parameter adjustment. For MQ conditions, ks-values were modified in the river tube, where the main flow is concentrated.
+The calibration was performed by adjusting equivalent sand roughness values (ks-values) within predefined river sections (Table \ref{tab:river_sections_ks}). It was conducted from downstream to upstream to account for backwater effects and ensure stable parameter adjustment. For MQ conditions, ks-values were modified in the river tube, where the main flow is concentrated. After five calculation runs, the desired agreement between measured and simulated water levels was achieved. Section 3 did not require any adjustment to obtain the desired results. The final ks-values for the different sections are presented in Table \ref{tab:river_sections_ks}.
 
 \begin{table}[h!]
 \centering
-\caption{Defined river sections and assigned roughness values}
+\caption{Defined river sections and assigned roughness values [m].}
 \label{tab:river_sections_ks}
 \begin{tabular}{lccc}
  & Section 1 & Section 2 & Section 3 \\
 \hline
-km & -- & -- & -- \\
-ks-value & -- & -- & -- \\
+km & 0 - 3.31 & 3.51 - 9.69 & 10.07 - 13.81 \\
+ks-value & $k_{s1(\mathrm{MQ})} = 0.06$ & $k_{s2(\mathrm{MQ})} = 0.12$ & -- \\
 \end{tabular}
 \end{table}
+
+Then, the HQ event was modelled. Using the adapted $k_s$ values in the river tube, the calculation converged already in the first simulation run and fulfilled the predefined deviation criterion of less than $\pm 0.01\,\mathrm{m}$, as shown for Calculation Run 6 in Table \ref{tab:calibration_runs}.
