@@ -24,7 +24,7 @@
 \small
 \parbox{\textwidth}{%
 \makebox[\textwidth][s]{%
-Modelling of Flow in Rivers and Estuaries -- Exercise No.\,2 -- Group 12 -- 30.05.2026%
+Modelling of Flow in Rivers and Estuaries -- Exercise No.\,2 -- Group 12 -- 04.06.2026%
 }\\
 Laura Böttcher (699133), Bente Baeter (527646), Salah Aldin Tadmory (652298)
 }%
@@ -41,8 +41,20 @@ Laura Böttcher (699133), Bente Baeter (527646), Salah Aldin Tadmory (652298)
 \usepackage{graphicx}
 \usepackage{float}
 \usepackage{caption}
-\captionsetup{font=small}
+\captionsetup[table]{position=bottom}
+
 \usepackage{placeins}
+
+
+% FORCE table captions BELOW
+\captionsetup[table]{position=bottom,skip=10pt}
+
+% optional: figures auch sauber unten
+\captionsetup[figure]{position=bottom}
+
+% >>> FIX: captions for tables below the table <<<
+\captionsetup{font=small}
+\captionsetup[table]{position=bottom}
 
 % --- Tables ---
 \usepackage{booktabs}
@@ -69,7 +81,9 @@ Laura Böttcher (699133), Bente Baeter (527646), Salah Aldin Tadmory (652298)
 \begin{document}
 
 \input{chapter1}
+\pagebreak
 \input{chapter2}
+\pagebreak
 \input{chapter3}
 
 \end{document}
